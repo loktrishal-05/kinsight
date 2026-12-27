@@ -35,6 +35,7 @@ MANUAL = {"typing-extensions": "PSF-2.0", "langchain-core": "MIT"}
 REVIEWED = {
     "certifi": "MPL-2.0 is file-level copyleft. Used unmodified as installed from PyPI (CA bundle); no obligation beyond keeping the notice.",
     "orjson": "MPL-2.0 (with Apache-2.0 / MIT) is file-level copyleft. Used unmodified as a compiled wheel; not vendored or patched.",
+    "meteorjson": "Trail of Bits fork of orjson, pulled in by langgraph and langsmith. Same terms and same use as orjson: unmodified compiled wheel; not vendored or patched.",
     "psycopg": "LGPL-3.0 permits use as a library from a differently licensed program. Installed unmodified from PyPI, dynamically imported, replaceable by the user (pip install), so the LGPL linking conditions are met. No LGPL code is copied into this repository.",
     "psycopg-binary": "Same as psycopg: the prebuilt libpq wheel, unmodified and replaceable. If the Docker image is ever redistributed, ship the LGPL text and offer the source of this package.",
     "hypothesis": "MPL-2.0, dev and test only. Not installed in the API image and not shipped.",
