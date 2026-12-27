@@ -8,6 +8,10 @@ updates:
     groups:
       python:
         patterns: ["*"]
+    ignore:
+      # hl7 0.5+ needs Python 3.11, but pyproject still allows 3.10. Dependabot then "updates" hl7 to the version
+      # it already has and the whole run crashes ("Expected content to change!"). Bump hl7 by hand until 3.10 is dropped.
+      - dependency-name: "hl7"
   - package-ecosystem: npm
     directory: /web
     schedule:
